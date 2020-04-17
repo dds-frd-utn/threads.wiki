@@ -1,2 +1,1 @@
-Welcome to the threads wiki!
- 
+Texto de prueba
